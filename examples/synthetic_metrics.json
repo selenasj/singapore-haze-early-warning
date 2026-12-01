@@ -1,0 +1,32 @@
+{
+  "data_status": "synthetic portfolio demonstration",
+  "season_folds": [
+    {
+      "held_out_season": 2023,
+      "train_rows": 80,
+      "test_rows": 40
+    },
+    {
+      "held_out_season": 2024,
+      "train_rows": 80,
+      "test_rows": 40
+    },
+    {
+      "held_out_season": 2025,
+      "train_rows": 80,
+      "test_rows": 40
+    }
+  ],
+  "metrics": {
+    "eligible_cutoffs": 120,
+    "positive_cutoffs": 9,
+    "episode_count": 6,
+    "episodes_covered": 3,
+    "episode_coverage": 0.5,
+    "cutoff_recall": 0.6666666666666666,
+    "false_alerts": 5,
+    "false_alert_rate": 0.04504504504504504,
+    "average_precision": 0.6762552262552262
+  },
+  "interpretation": "Metrics describe the synthetic predictions only. They are not the original team results and do not establish real-world forecasting performance."
+}
